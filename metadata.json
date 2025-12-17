@@ -1,0 +1,5 @@
+{
+  "name": "vgd",
+  "description": "Uma plataforma completa para calcular preços de produtos, gerenciar fretes, taxas de marketplaces e analisar margens de lucro com auxílio de IA.",
+  "requestFramePermissions": []
+}
